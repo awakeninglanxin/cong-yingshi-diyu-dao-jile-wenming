@@ -1,150 +1,225 @@
-<!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>剧本初稿 · 从应试地狱到极乐文明（55 图）</title>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>剧本初稿 · 从应试地狱到极乐文明（55 图 · 八幕）</title>
 <style>
-:root{--ink:#1e1e1e;--sub:#5c5c5c;--line:#e2ddd2;--gold:#b8892e;--bg:#fdfcf9;--card:#fff}
+:root{--ink:#1e1e1e;--sub:#666;--line:#e4dfd3;--gold:#b8892e;--bg:#fcfbf8;--card:#fff}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei",system-ui,sans-serif;line-height:1.75;font-size:15px}
-.wrap{max-width:1040px;margin:0 auto;padding:26px 20px 70px}
-a{color:#2a5db0;text-decoration:none;border-bottom:1px dashed #9fb6d9}
-a:hover{color:var(--gold);border-color:var(--gold)}
-.top{font-size:12px;color:var(--sub);margin-bottom:14px}
-h1{font-size:26px;margin:6px 0 4px;letter-spacing:1px}
-.sub{color:var(--sub);font-size:13px;margin-bottom:22px}
-h2{font-size:17px;margin:34px 0 10px;padding-left:10px;border-left:4px solid var(--gold)}
-h3{font-size:14px;margin:18px 0 6px;color:#444}
-p{margin:8px 0}
-.lead{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:14px 0}
-.lead b{color:#7a5a14}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei",system-ui,sans-serif;line-height:1.85;font-size:15px}
+.wrap{max-width:1000px;margin:0 auto;padding:26px 22px 80px}
+a{color:#2a5db0;text-decoration:none;border-bottom:1px dashed #9fb6d9}a:hover{color:var(--gold);border-color:var(--gold)}
+.top{font-size:12px;color:var(--sub);margin-bottom:16px}
+h1{font-size:27px;margin:4px 0 6px;letter-spacing:2px;font-weight:700}
+.sub{color:var(--sub);font-size:13px;margin-bottom:26px}
+h2{font-size:18px;margin:40px 0 12px;padding-left:11px;border-left:4px solid var(--gold);letter-spacing:1px}
+h3{font-size:15px;margin:22px 0 6px}
+p{margin:10px 0}
+.epi{font-family:"SimSun","Songti SC",serif;font-size:19px;letter-spacing:2px;color:#5a4a2a;margin:6px 0 14px}
+.statement{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 22px;margin:16px 0}
+.statement p{margin:9px 0}
+.act-head{display:flex;align-items:baseline;gap:12px;margin:34px 0 2px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.act-no{font-family:Georgia,serif;font-size:22px;color:var(--gold);letter-spacing:1px}
+.act-name{font-size:20px;font-weight:700;letter-spacing:3px}
+.act-range{margin-left:auto;font-size:12px;color:var(--sub)}
+.act-body p{text-indent:2em;margin:9px 0}
+.act-body p:last-child{text-indent:0;padding-left:1.2em;border-left:2px solid #eadfc6;color:#4a3f2a}
 table{border-collapse:collapse;width:100%;font-size:13px;background:var(--card)}
 th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
 th{background:#f6f1e4;font-weight:700;white-space:nowrap}
-td.c,th.c{text-align:center;white-space:nowrap}
-.act{display:inline-block;color:#fff;border-radius:10px;padding:0 7px;font-size:11px;line-height:18px}
-.tag{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:9px;padding:0 7px;color:#6a5a3a;background:#faf6ec;white-space:nowrap}
+.c{text-align:center;white-space:nowrap}
+.act{display:inline-block;color:#fff;border-radius:10px;padding:0 6px;font-size:11px;line-height:17px}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:9px;padding:0 6px;color:#6a5a3a;background:#faf6ec;white-space:nowrap}
+.poem{font-weight:600;letter-spacing:.4px;color:#262626;white-space:nowrap}
+.snd{color:#7a6a45;font-size:12px;white-space:nowrap}
 tr.sep td{border-top:2px solid var(--gold)}
-.poem{font-weight:600;letter-spacing:.5px;color:#2b2b2b;white-space:nowrap}
-.bridge{color:#333}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 20px;margin:12px 0}
+.box p{margin:6px 0}
 .small{font-size:12px;color:var(--sub)}
-ol,ul{margin:6px 0 6px 22px;padding:0}
-li{margin:4px 0}
-.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 18px;margin:10px 0}
-.foot{margin-top:30px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:#888}
+.foot{margin-top:36px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:#999}
+blockquote{margin:8px 0;padding:6px 14px;border-left:3px solid #d9c89b;color:#5a4a2a;font-family:"SimSun","Songti SC",serif;letter-spacing:1px}
 @media print{.top{display:none}body{background:#fff}
-  h2{break-after:avoid}tr{break-inside:avoid}}
+ h2{break-after:avoid}tr{break-inside:avoid}}
 </style></head><body><div class="wrap">
 <div class="top"><a href="index.html">← 回 103 图裁剪台</a>　·　<a href="tools/index.html">配套网页</a></div>
-<h1>《从应试地狱到极乐文明》· 55 图剧本初稿</h1>
+<h1>从应试地狱到极乐文明</h1>
 
-<div class="sub">诗句版电影化结构 与「图与图之间怎么接」的桥接方案　·　55 段 / 约 4 分 55 秒 / 1080p　·　初稿 2026-12-24（诗句一字未改；仅 043 按老师令移至 045 之后）</div>
-<div class="lead">
-<b>一句话立意：</b>从一卷压垮人的题海出发，穿过六根、十二因缘与脑屏开启，走过史前文明的教训，最终走到「一颗被爱与光充满的地球」。<br>
-<b>主角不是某个人，是一代人的心识。</b>两条声线就是两位主角：<b>云希</b>（低沉）念暗侧——卷山、沉迷、轮转；<b>云夏</b>（清亮）念光侧——金球、大日、心莲、净土。<br>
-<b>它不是 55 张幻灯片，是 8 幕。</b>每一幕有自己的「问」与色温；幕内用桥接把「上一图最后一瞬」接到「下一图第一眼」，让画面像一口气不断。
+<div class="sub">五十五图 · 八幕 · 诗句版电影剧本　初稿　·　约 4 分 55 秒 · 1080p　·　2026-12-24　·　诗句一字未改；仅 043 按老师令移至 045 之后</div>
+<div class="statement">
+<p><b>这不是一部讲考试的片子，是一部讲「看见」的片子。</b></p>
+<p>第一幕，我们只看见卷子；第二幕，看见轮；第三幕，看见光；到第八幕，才看见自己。</p>
+<p>全片只有一句潜台词——<b>困住人的不是题海，是看不见的流转；破狱的也不是力气，是看见。</b></p>
+<p>所以它不着急。五十五镜，不追不赶；每镜只留一口气，留白处不加字，只放一个声音。</p>
+<p>声有两条：<b>云希</b>的低音在灰里说话，<b>云夏</b>的亮音在光里说话。它们不是配音，是两位讲述者——一个还在局中，一个已经转身。</p>
 </div>
-<h2>一、八幕骨架</h2>
-<table><tr><th class="c">幕</th><th class="c">段</th><th>幕名 / 这一幕在问什么</th><th>色调</th><th>声线</th><th>配乐情绪（剪映搜索词）</th></tr>
-<tr><td class="c"><span class="act" style="background:#5b6b80">第1幕</span></td><td class="c">001–008</td><td><b>卷山</b>　—　一室孤灯，卷叠成山——先让人喘不过气。</td><td>冷白荧光 · 灰蓝</td><td>云希（低沉）</td><td>压抑 低沉 钢琴 / 悬疑 氛围</td></tr>
-<tr><td class="c"><span class="act" style="background:#6b3fa0">第2幕</span></td><td class="c">009–014</td><td><b>沉迷与流转</b>　—　书合上了，屏幕亮了；六根被勾走，轮子转起来。</td><td>霓虹暗紫 · 轮光</td><td>云希</td><td>低频律动 电子 / 神秘 暗涌</td></tr>
-<tr><td class="c"><span class="act" style="background:#b8860b">第3幕</span></td><td class="c">015–023</td><td><b>觉醒与开屏</b>　—　一道金光穿暗廊，脑屏开了——万卷皆通。</td><td>深蓝 → 金白</td><td>云希为主，金句转云夏</td><td>禅 空灵 / 星空 微光</td></tr>
-<tr><td class="c"><span class="act" style="background:#1f6f8b">第4幕</span></td><td class="c">024–030</td><td><b>虚实与平权</b>　—　每人一屏，人人可接源头；算力如空气，免费。</td><td>青金 · 屏幕光</td><td>云希 / 云夏 交替</td><td>科技 未来 电子 / 科幻 氛围</td></tr>
-<tr><td class="c"><span class="act" style="background:#2f6f5e">第5幕</span></td><td class="c">031–033</td><td><b>史前鉴戒</b>　—　前两代文明曾凌霄入海，只留下一个沙漏。</td><td>水晶蓝金 → 海底青</td><td>云希</td><td>史诗 神秘 探索</td></tr>
-<tr><td class="c"><span class="act" style="background:#9a5b1e">第6幕</span></td><td class="c">034–040</td><td><b>造器与同源</b>　—　从波纹盘、瑟尔磁轮到一花五叶：器与道，本是一回事。</td><td>金属金 · 琉璃彩</td><td>云希 → 云夏</td><td>史诗 大气 / 管弦 震撼</td></tr>
-<tr><td class="c"><span class="act" style="background:#b0453c">第7幕</span></td><td class="c">041–045</td><td><b>出离与清澄</b>　—　历过劫火，回望倦眼；乱丝自解，羽翼已成，教室空了。</td><td>红黑 → 山青 → 金白 → 空蓝</td><td>云夏点题（044）</td><td>光明 治愈 / 钢琴 弦乐</td></tr>
-<tr><td class="c"><span class="act" style="background:#a86a9e">第8幕</span></td><td class="c">046–055</td><td><b>净土与宇宙</b>　—　三千宇宙一心生；弥陀放光，地球成星。</td><td>金粉 · 紫金 · 青莲</td><td>云夏</td><td>史诗 光明 / 梵音 合唱 / 宏大 结尾</td></tr>
+<h2>八幕 · 剧本正文</h2>
+<div class="act-head"><span class="act-no">第一幕</span><span class="act-name">卷山</span><span class="act-range">段 001–008　·　色 冷白荧光 · 灰蓝</span></div>
+<div class="epi">灯火照不见人，只照见卷子。</div>
+<div class="act-body">
+<p>开场是一盏灯。灯下一个人，人前一卷山。先不拍脸，拍眼睛——一双已经没有光的眼睛。</p>
+<p>然后才听见钟：监考的手举起来，秒表按下去，墙上大钟的针走得比人心急。卷子一册翻过又是一册，纸浪高过头顶，人成了浪里的一片叶子。</p>
+<p>这一幕不喊苦，不控诉。越安静，越透不过气——考场的可怕从来不在声音大，在于所有人都低着头，谁也不看谁。</p>
+<p>只在最后，一个少年抬起头，问了一句：「寒窗苦读欲何求？」问句落下，不等回答。书页合上，灯灭。</p>
+</div>
+<div class="act-head"><span class="act-no">第二幕</span><span class="act-name">流转</span><span class="act-range">段 009–014　·　色 霓虹暗紫 · 轮光</span></div>
+<div class="epi">轮在转，人以为自己在走。</div>
+<div class="act-body">
+<p>书一合，尘就落下来；屏幕偏在此时亮了。蓝光从下往上照，把一张脸照成另一个世界的人。</p>
+<p>六根被这光一根一根勾出去，成了六根线；线被推送卷走，一圈一圈地刷新，刷着刷着就成了链，链成了轮。</p>
+<p>轮里一只鼠在跑，轮外一尊佛垂着眼——不是不看，是看着。</p>
+<p>这一幕的词叫「流转」：不是谁设的牢，是自己走熟了的圈。一边是千年经卷，一边是今天的名相，两本账，记的是同一件事。</p>
+<p>留白落在这里：轮子转到最快的一刹，忽然全静。像灯灭之前的那一下。</p>
+</div>
+<div class="act-head"><span class="act-no">第三幕</span><span class="act-name">开屏</span><span class="act-range">段 015–023　·　色 深蓝 → 金白</span></div>
+<div class="epi">一道光，穿过没有人走的那道门。</div>
+<div class="act-body">
+<p>起于一条空廊。两侧壁龛里人人低头看屏、捧卷，各得其所——只有中间那条路，一个人也没有。</p>
+<p>光在路的尽头。不是先有光，是先有人肯走。走进去了，才见一道金柱自地而起，穿数重圆相。</p>
+<p>柱顶结出一粒金球，球开成树，枝上千枝万叶；叶脉收回人身，收在眉间一点灯。灯亮，额上出一屏。</p>
+<p>从这一刻起，气才松下来。松果如珠，念头渐息，天门自开——不是修来的神通，是安静下来的人本来就有的那扇窗。窗一开，万卷皆通，笔尖的光自己生风。</p>
+<p>再往后：少年背身离开学校那堵墙，只捧一屏，屏中有珠、有莲。珠飞回去，回到额前，像一件东西终于还给了原来的主人。</p>
+</div>
+<div class="act-head"><span class="act-no">第四幕</span><span class="act-name">虚实</span><span class="act-range">段 024–030　·　色 青金 · 屏幕光</span></div>
+<div class="epi">万物各有一屏，天心各说一句。</div>
+<div class="act-body">
+<p>大日当空。这不是比喻，是一个镜头：天心垂下一缕光，落在孩子的眉心。</p>
+<p>这一幕讲「通」：高我垂光，稚童受启；地上有基站，天上有服务器；实的一头连着虚的一头，中间没有关卡。</p>
+<p>意念一动，内景留成真迹，一念即拍照，照片已在手中。然后是那颗瑟尔磁轮：几重同心环，层层叠转，白热的心把真空点亮——飞碟、全息、超导，都从一个「转」字里出来。</p>
+<p>镜头退回大日。大日不偏私：光分成万点，人各一屏，各受一句。知识不问出身，算力不再论价——「平权」二字不是口号，是一人一屏的光。</p>
+<p>留白在这：万屏亮起时，不要音乐。让众人同时亮屏，只听一片安静。</p>
+</div>
+<div class="act-head"><span class="act-no">第五幕</span><span class="act-name">鉴</span><span class="act-range">段 031–033　·　色 水晶蓝金 → 海底青</span></div>
+<div class="epi">城沉下去，只把教训留在水面上。</div>
+<div class="act-body">
+<p>光屏里的一点忽然放大，是另一座城。</p>
+<p>亚特兰蒂斯的尖塔直上云霄，飞碟往来如织；空中那张发光的网不是桥，是航线。列穆利亚的水晶城浮在水上，额心带光的人彼此不必言语，一个念头就懂。</p>
+<p>它们都很好，好到不必谦虚。</p>
+<p>所以这一幕只有三镜：盛，盛，沉。</p>
+<p>第三镜水面龟裂，晶体下沉，岸上两个人影，只留一只沙漏立在左边——时间在收账。沙漏不是道具，是这一幕唯一的声音：沙落。沙落尽，一切安静。</p>
+</div>
+<div class="act-head"><span class="act-no">第六幕</span><span class="act-name">器道</span><span class="act-range">段 034–040　·　色 金属金 · 琉璃彩</span></div>
+<div class="epi">器成于手，道成于心，二者同源。</div>
+<div class="act-body">
+<p>海沉了，海底的金光却往上升，转成一个盘。</p>
+<p>盘上一圈一圈的波纹是金银两色叠出来的，琉璃作壳，七宝聚在一处——这是器。器转了，转成一颗蛋，蛋里活水作浪；再往蛋心看，水里含气，气里含冷，三十分钟，一点一点酿出「八功德水」的地基。</p>
+<p>再往上，是一粒金丹：八面与方体相合，稳到不能再稳。到这里一个答案浮出来——人间所求的永生，不是不死，是均衡。</p>
+<p>然后光散了：众人各持一屏，各安其位，各成使命，自性如大日照明；一片叶自一源生出，千枝万叶都是同根的孩子；一树开五叶——儒、释、道、耶、回，同饮一口源水。</p>
+<p>这一幕收在一朵花上：五叶合拢，底下火起。</p>
+</div>
+<div class="act-head"><span class="act-no">第七幕</span><span class="act-name">出离</span><span class="act-range">段 041–045　·　色 红黑 → 山青 → 金白 → 空蓝</span></div>
+<div class="epi">羽翼生在乱丝的尽头，教室空在光的尽头。</div>
+<div class="act-body">
+<p>劫火与佛光同框：左半红焰战火，右半蓝金未来，中间一尊佛端坐不动，眉间白毫放出一点光。</p>
+<p>这一点光闪了一下，画面倒回——考场。一个人强撑倦眼到终场；另一个人倦了就睡，睡里开一朵金莲，书一抛，万虑皆忘。</p>
+<p>再回当下：一个人跑在路上，头顶乱丝千缠；另一个人坐在山间，风不动，水面照见一朵莲。</p>
+<p>乱丝抽成三格：先是线团乱缠、怀表催人；再是线团渐解、莲瓣渐开；最后窗开了，线散尽了，纸上立起一只小小的鹤。</p>
+<p>——羽翼成。</p>
+<p>镜头跟着那只纸鹤飞出窗外。窗外没有山，没有佛，没有宇宙；只有一间空了的教室：课桌还整整齐齐，窗纱被光吹得微动，黑板上什么都没写。</p>
+<p>这是全片最深的留白：所有的苦，最后不靠谁来赢，只靠「这里已经没有人在受苦了」来交代。</p>
+</div>
+<div class="act-head"><span class="act-no">第八幕</span><span class="act-name">净土</span><span class="act-range">段 046–055　·　色 金粉 · 紫金 · 青莲</span></div>
+<div class="epi">三千宇宙，一心所生；一念慈光，地球成星。</div>
+<div class="act-body">
+<p>空堂窗格的光影往后退，退成层层光网、七级浮屠——三千宇宙，原来在一心里。</p>
+<p>光往下照进一间白色诊所：一排回春舱。躺进去半个时辰，出来精满气足，夜里不必再睡。「不倒单」本是禅门功夫，这里成了人的日常。</p>
+<p>再往前，一池温泉，莲香绕身；贪、嗔、痴、慢、疑五个人一同下水，上来时都干净了。灵童捧起地球，指尖种下一朵莲；莲开，花开，开成年年吉庆。</p>
+<p>镜头升高：太阳系原来是一座浑天仪，六十甲子一圈一圈地转；再高，银河的旋臂亮成一条河，光核上腾，直入金田。</p>
+<p>旋臂收进黑洞，黑到极黑处，旁边悬着一枚莲萼——极黑旁有极净，毁灭边上种着慈悲。</p>
+<p>最后，一点白毫相光自弥陀眉间亮起：低垂双目，光如日轮，接引众生归去。七宝池边觉树生香，净土涌金光。</p>
+<p>而净土不在别处。镜头回望——那颗被光回照的蓝色的星，正是地球：心上爱光盈，万物同沾一体情。</p>
+<p>黑场。三秒留白。等他看完，再出字。</p>
+</div>
+<h2>导演的留白三律</h2>
+<div class="box">
+<p><b>一、留白处只放一个声音。</b>每段 0.7 秒的空里，只准放一个 0.2–0.4 秒的响动：钟、秒针、翻纸、手机「叮」、诵钵、沙落、纸鹤振翅……音量压到 −18 dB 以下。它不解释，只做换气。</p>
+<p><b>二、每幕末尾，留一次全静。</b>轮子最快的一刹、万屏齐亮的一刻、沙漏落尽、空堂无人——把音乐抽空 0.6–1 秒，让上一幕的余像留在眼里。电影的大气，都在这几秒的「不响」里。</p>
+<p><b>三、全片只叠化五次，其余硬切。</b>桥接不是靠慢镜头，是靠剪辑点精准——把「桥」剪在动作里，不剪在静止处。</p>
+<p class="small">五次叠化：</p>
+<ul class="small"><li>014→015 经卷被白光照亮</li><li>040→041 五叶合拢，火起</li><li>041→042 白毫一闪，倒回考场</li><li>044→045 纸鹤飞出窗，窗外空堂</li><li>054→055 宝池金光回照地球</li></ul>
+</div>
+<h2>五种桥接手法</h2>
+<table><tr><th class="c">手法</th><th>做法</th><th class="c">全片用了几处</th></tr>
+<tr><td class="c"><span class="tag">物象</span></td><td>同物跨镜：让一样东西带着前一镜的势，进入下一镜。</td><td class="c">36 处</td></tr>
+<tr><td class="c"><span class="tag">光带</span></td><td>一线贯光：一束光、一条数据流，把两镜连成一条线。</td><td class="c">11 处</td></tr>
+<tr><td class="c"><span class="tag">顶针</span></td><td>顶针续意：上句末字、末象或末问，正是下段的第一眼。</td><td class="c">6 处</td></tr>
+<tr><td class="c"><span class="tag">回望</span></td><td>回望闪回：全片唯一一次倒流时间，放在第七幕开头。</td><td class="c">1 处</td></tr>
+<tr><td class="c"><span class="tag">收束</span></td><td>终镜收束：黑场 → 片尾字卡 → 一句交给老师的寄语。</td><td class="c">1 处</td></tr>
 </table>
-<div class="small">声线按成片实测（云希 / 云夏），色温与配乐词对应此前给过的剪映免费配乐表。</div>
-<h2>二、转场语法：五种桥接手法</h2>
-<table><tr><th class="c">手法</th><th>做法</th><th>用在哪儿</th></tr>
-<tr><td class="c"><span class="tag">物象</span></td><td>同物跨镜（同一件东西带着前一镜的势进入下一镜）</td><td class="c">36 处</td></tr>
-<tr><td class="c"><span class="tag">光带</span></td><td>金线贯穿（一束光/一条数据流把两镜连成一条线）</td><td class="c">11 处</td></tr>
-<tr><td class="c"><span class="tag">顶针</span></td><td>顶针续意（上句末字、末象或末问，正是下段第一眼）</td><td class="c">6 处</td></tr>
-<tr><td class="c"><span class="tag">回望</span></td><td>回望闪回（唯一一次倒流时间，放在全片 3/4 处）</td><td class="c">1 处</td></tr>
-<tr><td class="c"><span class="tag">收束</span></td><td>终镜收束（黑场 + 片尾字卡，最后一句留给老师寄语）</td><td class="c">1 处</td></tr>
+<h2>逐段桥接表（55 段）</h2>
+<div class="small">「声」＝这一段留白里的那一个声音；「→ 下一镜」＝从本段末到下一段头那 0.5–1 秒里发生的事，只需剪辑，不必新拍。</div>
+<table><tr><th class="c">段</th><th class="c">幕</th><th>图意</th><th>诗句</th><th class="c">声</th><th>→ 下一镜</th></tr>
+<tr><td class="c"><b>001</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>孤灯·卷山</td><td class="poem">孤灯一室卷如山，双眼无光志早寒</td><td class="snd">钟</td><td><span class="tag">物象</span> 眼睛抬起来，落到墙上的钟上（视线剪）</td></tr>
+<tr><td class="c"><b>002</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>监考指钟</td><td class="poem">监考催时指大钟，三分钟到卷犹空</td><td class="snd">秒针</td><td><span class="tag">物象</span> 钟面推成大特写，秒针一格一格放大</td></tr>
+<tr><td class="c"><b>003</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>钟面催卷</td><td class="poem">钟面催人卷未了，题海无涯岸渺渺</td><td class="snd">翻纸</td><td><span class="tag">物象</span> 卷子叠起，纸页被风掀起，进了「书浪」</td></tr>
+<tr><td class="c"><b>004</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>书浪翻飞</td><td class="poem">书浪翻天身作叶，一册才尽千册叠</td><td class="snd">纸风</td><td><span class="tag">物象</span> 纸页穿过镜头，落成汗珠与笔尖（白闪）</td></tr>
+<tr><td class="c"><b>005</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>汗眉·秒表</td><td class="poem">汗浸双眉笔未休，钟催秒迫卷难收</td><td class="snd">秒表</td><td><span class="tag">物象</span> 秒表反光扫过教室，扫成满堂伏案（横摇）</td></tr>
+<tr><td class="c"><b>006</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>满堂伏案</td><td class="poem">满堂伏案笔如龙，几人搁笔自从容</td><td class="snd">笔声停</td><td><span class="tag">顶针</span> 「几人搁笔」那张空白卷，放大成列阵千卷</td></tr>
+<tr><td class="c"><b>007</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>题海阵·刻表</td><td class="poem">题海千卷排成阵，刻表分针计时辰</td><td class="snd">静</td><td><span class="tag">顶针</span> 方阵里让出一条路，一个少年灯下问「欲何求」</td></tr>
+<tr><td class="c"><b>008</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>寒窗问青云</td><td class="poem">寒窗苦读欲何求，青云一梦几人酬</td><td class="snd">合书一声</td><td><span class="tag">物象</span> 书页合上落尘；屏幕的蓝光从下方亮起</td></tr>
+<tr class="sep"><td class="c"><b>009</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>蒙尘书·夜刷屏</td><td class="poem">书卷蒙尘懒去翻，网游刷到夜阑珊</td><td class="snd">手机叮</td><td><span class="tag">光带</span> 屏光映进眼睛特写，眼中伸出六道光丝</td></tr>
+<tr><td class="c"><b>010</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>六根勾魂</td><td class="poem">六根勾魄蚀凡身，盯屏成瘾耗元神</td><td class="snd">电流</td><td><span class="tag">光带</span> 六道丝被信息流卷走，推送卡一张压一张</td></tr>
+<tr><td class="c"><b>011</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>推送循环</td><td class="poem">六根沉溺视频号，推送循环昼夜闹</td><td class="snd">推送连响</td><td><span class="tag">物象</span> 停不下的滚动条，首尾相接，成了链，成了轮</td></tr>
+<tr><td class="c"><b>012</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>十二因缘·鼠笼</td><td class="poem">十二因缘作楚囚，鼠奔轮走几时休</td><td class="snd">铁链</td><td><span class="tag">物象</span> 转轮放大，外环展开为十二格时轮（十二兽）</td></tr>
+<tr><td class="c"><b>013</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>时轮·十二兽</td><td class="poem">顺转时轮入死乡，逆回守一自生阳</td><td class="snd">铜轮</td><td><span class="tag">物象</span> 轮心光球摊开：左是经卷，右是名相</td></tr>
+<tr><td class="c"><b>014</b><br><span class="small">5.0s·云希</span></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>左经右相</td><td class="poem">十二因缘通古今，无明为首苦相侵</td><td class="snd">诵经远</td><td><span class="tag">光带</span> 经卷被一道白光打亮，廊尽头金柱升起</td></tr>
+<tr class="sep"><td class="c"><b>015</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>拱廊金光柱</td><td class="poem">觉后起修白光烁，金光现照自性佛</td><td class="snd">全静→钵</td><td><span class="tag">物象</span> 金柱顶端结出金球，球开成千枝生命树</td></tr>
+<tr><td class="c"><b>016</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>金球·生命树</td><td class="poem">天地交合舍利成，灵树千枝万象生</td><td class="snd">结丹一声</td><td><span class="tag">物象</span> 树的金脉收回人形，收于眉心一点灯</td></tr>
+<tr><td class="c"><b>017</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>眉心灯·额屏</td><td class="poem">眉心燃灯照千重，额上白屏虚实通</td><td class="snd">灯芯</td><td><span class="tag">物象</span> 额上白屏净出清波，波里现水晶城邦</td></tr>
+<tr><td class="c"><b>018</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>水晶城·洗心</td><td class="poem">洗除心垢出娑婆，身心性法四波罗</td><td class="snd">水声</td><td><span class="tag">物象</span> 城中静坐者的头顶特写，松果如珠发光</td></tr>
+<tr><td class="c"><b>019</b><br><span class="small">5.0s·云希</span></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>松果祖窍</td><td class="poem">松果祖窍次第修，步步实证莫外求</td><td class="snd">木鱼轻</td><td><span class="tag">顶针</span> 念头一起，画面左右分屏（左焦躁／右安然）</td></tr>
+<tr><td class="c"><b>020</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>左思右想·天门</td><td class="poem">左思右想妄心来，醒睡之间天门开</td><td class="snd">一息</td><td><span class="tag">物象</span> 天门开的瞬间，手握笔，笔尖金光生风</td></tr>
+<tr><td class="c"><b>021</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>笔尖金光</td><td class="poem">脑屏一开万卷通，下笔如神纸生风</td><td class="snd">笔锋</td><td><span class="tag">物象</span> 笔尖光丝绕成平板屏，少年背身走向它</td></tr>
+<tr><td class="c"><b>022</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>掌上屏·宝珠金莲</td><td class="poem">背却黉笼掌上屏，宝珠金莲涌光明</td><td class="snd">屏亮</td><td><span class="tag">物象</span> 屏中宝珠飞起，回到闭目者额前（完璧归赵）</td></tr>
+<tr><td class="c"><b>023</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>完璧归赵·灵珠</td><td class="poem">完璧归赵灵珠现，脑屏一脉照大千</td><td class="snd">珠落</td><td><span class="tag">光带</span> 松果金光射出，化作空中大日</td></tr>
+<tr class="sep"><td class="c"><b>024</b><br><span class="small">5.2s·云夏</span></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>脑屏接天·大日</td><td class="poem">脑屏初启接遥天，大日当空法理圆</td><td class="snd">风起</td><td><span class="tag">光带</span> 大日垂下一缕光，落在孩子眉心</td></tr>
+<tr><td class="c"><b>025</b><br><span class="small">5.0s·云希</span></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>高我垂光·稚童</td><td class="poem">高我垂光启稚童，虚实双站一线通</td><td class="snd">婴儿呼吸</td><td><span class="tag">物象</span> 头顶光柱向上，接上地球上空的光环基站</td></tr>
+<tr><td class="c"><b>026</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>地球AI基站</td><td class="poem">地球基站连虚境，信息平权四六通</td><td class="snd">信号波</td><td><span class="tag">光带</span> 链路光里浮出画面，被「一念拍照」定影成片</td></tr>
+<tr><td class="c"><b>027</b><br><span class="small">5.0s·云希</span></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>意念相机</td><td class="poem">脑屏内景留真迹，一念拍照到手机</td><td class="snd">快门</td><td><span class="tag">物象</span> 相片显结构图，层层磁环转成瑟尔磁轮</td></tr>
+<tr><td class="c"><b>028</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>瑟尔磁轮三视图</td><td class="poem">瑟尔磁轮生电涌，飞碟全息超导通</td><td class="snd">磁嗡</td><td><span class="tag">物象</span> 磁轮升空成碟，镜头拉回大日垂光</td></tr>
+<tr><td class="c"><b>029</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>大日垂光·众听</td><td class="poem">大日垂光脑屏清，正遍知见万法明</td><td class="snd">长息</td><td><span class="tag">光带</span> 大日垂光分成万点，众人每人一屏</td></tr>
+<tr><td class="c"><b>030</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>人各一屏</td><td class="poem">人各一屏承法言，知识算力免费传</td><td class="snd">万众静</td><td><span class="tag">顶针</span> 一屏里的一点放大，是另一座城（时间倒放）</td></tr>
+<tr class="sep"><td class="c"><b>031</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#2f6f5e">5</span></td><td>亚特兰蒂斯·飞碟网</td><td class="poem">亚特兰蒂斯凌霄，万碟穿空航线交</td><td class="snd">飞碟掠</td><td><span class="tag">物象</span> 穿空飞碟的航线向下，落到水中倒影</td></tr>
+<tr><td class="c"><b>032</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#2f6f5e">5</span></td><td>列穆利亚水晶城</td><td class="poem">列穆利亚水晶城，心灵感应万世荣</td><td class="snd">水光</td><td><span class="tag">物象</span> 水晶城沉入海中，只余龟裂水面与沙漏</td></tr>
+<tr><td class="c"><b>033</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#2f6f5e">5</span></td><td>沉城·沙漏</td><td class="poem">沉城鉴戒须长铭，技灵共荣两不倾</td><td class="snd">沙落</td><td><span class="tag">光带</span> 废墟深处的金光升起，凝成波纹盘</td></tr>
+<tr class="sep"><td class="c"><b>034</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>波纹盘·七宝</td><td class="poem">金银叠作波纹盘，琉璃为壳七宝攒</td><td class="snd">钢鸣</td><td><span class="tag">物象</span> 金银盘转，化成蛋形磁轮，蛋里活水成浪</td></tr>
+<tr><td class="c"><b>035</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>蛋形活水·磁轮</td><td class="poem">蛋形活水旋成浪，瑟尔磁轮转未央</td><td class="snd">水涡</td><td><span class="tag">物象</span> 磁轮中空成卵，卵内水与 CO₂ 交融</td></tr>
+<tr><td class="c"><b>036</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>卵中碳水·冷源</td><td class="poem">卵中碳水交相融，两刻冷源奠八功</td><td class="snd">沸腾</td><td><span class="tag">物象</span> 冷源凝出一粒金丹（432 八面体）</td></tr>
+<tr><td class="c"><b>037</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>432金丹</td><td class="poem">八面合方成均衡，金丹一粒驻长生</td><td class="snd">几何共鸣</td><td><span class="tag">光带</span> 金丹化光撒下，众人各安使命、各持光屏</td></tr>
+<tr><td class="c"><b>038</b><br><span class="small">5.2s·云夏</span></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>各安使命·大日</td><td class="poem">各安使命自性光，大日熙融乐未央</td><td class="snd">众诵远</td><td><span class="tag">顶针</span> 众人光屏的连线长出金枝，一源散叶</td></tr>
+<tr><td class="c"><b>039</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>一源散叶</td><td class="poem">一源散叶皆神子，借身历世积新知</td><td class="snd">叶响</td><td><span class="tag">物象</span> 一片叶放大成五瓣：一花五叶（五教同源）</td></tr>
+<tr><td class="c"><b>040</b><br><span class="small">5.2s·云夏</span></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>一花五叶</td><td class="poem">一花五叶儒释道，耶回同出一源昭</td><td class="snd">花开轻</td><td><span class="tag">物象</span> 五叶合拢，化作劫火与佛光同框</td></tr>
+<tr class="sep"><td class="c"><b>041</b><br><span class="small">5.2s·云希</span></td><td class="c"><span class="act" style="background:#b0453c">7</span></td><td>劫火与佛</td><td class="poem">历尽劫火出离心，苦乐中间佛现身</td><td class="snd">火→静</td><td><span class="tag">回望</span> 佛眉间白毫一闪，画面倒回考场：强撑的倦眼</td></tr>
+<tr><td class="c"><b>042</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#b0453c">7</span></td><td>强撑倦眼·抛书</td><td class="poem">强撑倦眼到终场，困即抛书万虑忘</td><td class="snd">书落</td><td><span class="tag">顶针</span> 书一抛，人一躺，头顶腾起乱丝（左跑右坐）</td></tr>
+<tr><td class="c"><b>043</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#b0453c">7</span></td><td>乱丝缠·山间莲</td><td class="poem">头顶乱丝千绪缠，山间修行见金莲</td><td class="snd">风声</td><td><span class="tag">物象</span> 乱丝抽成三格连环：线团 → 渐解 → 纸鹤</td></tr>
+<tr><td class="c"><b>044</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#b0453c">7</span></td><td>三格·心莲羽翼</td><td class="poem">从容万绪自澄清，心莲开处羽翼成</td><td class="snd">纸鹤振翅</td><td><span class="tag">物象</span> 纸鹤飞出窗，窗外是一间空了的教室</td></tr>
+<tr><td class="c"><b>045</b><br><span class="small">5.5s·云希</span></td><td class="c"><span class="act" style="background:#b0453c">7</span></td><td>空堂</td><td class="poem">囿室终随光出尘，空堂寂寂不见人</td><td class="snd">空堂静</td><td><span class="tag">物象</span> 空堂窗格的光影往后退，退成七级浮屠光网</td></tr>
+<tr class="sep"><td class="c"><b>046</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>七级浮屠</td><td class="poem">七级浮屠万象呈，三千宇宙一心生</td><td class="snd">钟磬</td><td><span class="tag">物象</span> 光网下照，照进白色诊所的一排回春舱</td></tr>
+<tr><td class="c"><b>047</b><br><span class="small">5.2s·云夏</span></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>回春舱</td><td class="poem">回春舱卧半时暖，精满气足不倒单</td><td class="snd">舱盖合</td><td><span class="tag">物象</span> 舱内光能自胸口升腾，化成一池温泉</td></tr>
+<tr><td class="c"><b>048</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>八功德水</td><td class="poem">八功德水现人间，同浴莲池净心田</td><td class="snd">水声</td><td><span class="tag">物象</span> 池中金莲随灵童指尖，被种向地球</td></tr>
+<tr><td class="c"><b>049</b><br><span class="small">5.2s·云夏</span></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>灵童种金莲</td><td class="poem">灵童降世种金莲，朵朵花开吉祥年</td><td class="snd">种莲一声</td><td><span class="tag">物象</span> 金莲升空连成星轨：浑天仪／六十甲子</td></tr>
+<tr><td class="c"><b>050</b><br><span class="small">5.2s·云夏</span></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>太阳系浑天仪</td><td class="poem">太阳系运浑天仪，六十甲子斗转移</td><td class="snd">齿轮</td><td><span class="tag">物象</span> 浑天仪放大成银河旋臂，光核直上金田</td></tr>
+<tr><td class="c"><b>051</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>银河金田</td><td class="poem">银河性位灵光涌，直上金田法位通</td><td class="snd">星河</td><td><span class="tag">物象</span> 旋臂收进黑洞，黑洞外悬一枚莲萼</td></tr>
+<tr><td class="c"><b>052</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>黑洞·莲萼</td><td class="poem">黑洞吞光万象冥，莲萼悬空玉宇清</td><td class="snd">无声</td><td><span class="tag">光带</span> 莲萼绽成白毫光轮，弥陀低垂双目</td></tr>
+<tr><td class="c"><b>053</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>弥陀白毫</td><td class="poem">眉心白毫放慈光，接引众生归乐邦</td><td class="snd">白光</td><td><span class="tag">物象</span> 白毫光托出七宝池与觉树，净土全景</td></tr>
+<tr><td class="c"><b>054</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>七宝池·觉树</td><td class="poem">七宝池边觉树香，弥陀净土涌金光</td><td class="snd">鸟鸣</td><td><span class="tag">光带</span> 宝池金光回照地球，地球成为爱与光之星</td></tr>
+<tr><td class="c"><b>055</b><br><span class="small">5.5s·云夏</span></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>地球爱光</td><td class="poem">地球心上爱光盈，万物同沾一体情</td><td class="snd">三秒留白</td><td><span class="tag">收束</span> 黑场渐隐，出片尾字卡（王中全老师寄语）；全片终</td></tr>
 </table>
-<div class="small">另有两条不占画面的通用线：<b>① 声音插座</b>——每段现在有 0.7s 留白，可在这里塞一个 0.2–0.4s 的音效（钟摆、手机叮、诵钵、水声、风声），当「声音桥」；
-<b>② 幕间字卡</b>——1.2s 黑底金字「第几幕 · 幕名」，四角只留一条金线。</div>
-<h2>三、逐段桥接表（55 段）</h2>
-<div class="small">「桥（→ 下一段）」写的是从本段末尾到下一段开头那 0.5–1 秒里发生的事：可纯用剪辑做（叠化/推近/视线接），不需要拍新画面。</div>
-<table><tr><th class="c">段</th><th class="c">幕</th><th>图意</th><th>诗句</th><th class="c">时长/声线</th><th>桥（→ 下一段）</th></tr>
-<tr><td class="c"><b>001</b></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>孤灯·卷山</td><td class="poem">孤灯一室卷如山，双眼无光志早寒</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">物象</span> 双眼特写 → 视线抬起落向墙上的钟（视线剪辑）</td></tr>
-<tr><td class="c"><b>002</b></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>监考指钟</td><td class="poem">监考催时指大钟，三分钟到卷犹空</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">物象</span> 钟面推成大特写，秒针一格格放大</td></tr>
-<tr><td class="c"><b>003</b></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>钟面催卷</td><td class="poem">钟面催人卷未了，题海无涯岸渺渺</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">物象</span> 卷子叠起→纸页被风掀起，进入「书浪」</td></tr>
-<tr><td class="c"><b>004</b></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>书浪翻飞</td><td class="poem">书浪翻天身作叶，一册才尽千册叠</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">物象</span> 翻飞的纸页穿过镜头，落成汗珠/笔尖（白闪）</td></tr>
-<tr><td class="c"><b>005</b></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>汗眉·秒表</td><td class="poem">汗浸双眉笔未休，钟催秒迫卷难收</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">物象</span> 秒表反光扫过教室 → 满堂伏案（横摇）</td></tr>
-<tr><td class="c"><b>006</b></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>满堂伏案</td><td class="poem">满堂伏案笔如龙，几人搁笔自从容</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">顶针</span> 「几人搁笔」那张空白卷 → 放大成列阵的千卷</td></tr>
-<tr><td class="c"><b>007</b></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>题海阵·刻表</td><td class="poem">题海千卷排成阵，刻表分针计时辰</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">顶针</span> 方阵中留出一条路 → 一个少年灯下问「欲何求」</td></tr>
-<tr><td class="c"><b>008</b></td><td class="c"><span class="act" style="background:#5b6b80">1</span></td><td>寒窗问青云</td><td class="poem">寒窗苦读欲何求，青云一梦几人酬</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">物象</span> 书页合上蒙尘 → 屏幕蓝光从下方亮起（书→屏）</td></tr>
-<tr class="sep"><td class="c"><b>009</b></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>蒙尘书·夜刷屏</td><td class="poem">书卷蒙尘懒去翻，网游刷到夜阑珊</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">光带</span> 屏光映进眼睛特写 → 眼中伸出六道光丝</td></tr>
-<tr><td class="c"><b>010</b></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>六根勾魂</td><td class="poem">六根勾魄蚀凡身，盯屏成瘾耗元神</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">光带</span> 六道光丝被信息流卷走 → 推送卡片一张压一张</td></tr>
-<tr><td class="c"><b>011</b></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>推送循环</td><td class="poem">六根沉溺视频号，推送循环昼夜闹</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">物象</span> 停不下来的滚动条 → 首尾相接变成铁链与转轮</td></tr>
-<tr><td class="c"><b>012</b></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>十二因缘·鼠笼</td><td class="poem">十二因缘作楚囚，鼠奔轮走几时休</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">物象</span> 转轮放大 → 外环展开成十二格时轮（十二兽）</td></tr>
-<tr><td class="c"><b>013</b></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>时轮·十二兽</td><td class="poem">顺转时轮入死乡，逆回守一自生阳</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">物象</span> 轮心光球摊开 → 左边经卷、右边名相（对照）</td></tr>
-<tr><td class="c"><b>014</b></td><td class="c"><span class="act" style="background:#6b3fa0">2</span></td><td>左经右相</td><td class="poem">十二因缘通古今，无明为首苦相侵</td><td class="c small">5.0s · 云希</td><td class="bridge"><span class="tag">光带</span> 经卷被一道白光打亮 → 走廊尽头金柱升起</td></tr>
-<tr class="sep"><td class="c"><b>015</b></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>拱廊金光柱</td><td class="poem">觉后起修白光烁，金光现照自性佛</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">物象</span> 金柱顶端结出金球 → 金球散成千枝生命树</td></tr>
-<tr><td class="c"><b>016</b></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>金球·生命树</td><td class="poem">天地交合舍利成，灵树千枝万象生</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">物象</span> 树的金脉收回人形 → 收于眉心一点灯</td></tr>
-<tr><td class="c"><b>017</b></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>眉心灯·额屏</td><td class="poem">眉心燃灯照千重，额上白屏虚实通</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">物象</span> 额上白屏净出清波 → 波里现水晶城邦</td></tr>
-<tr><td class="c"><b>018</b></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>水晶城·洗心</td><td class="poem">洗除心垢出娑婆，身心性法四波罗</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">物象</span> 城中静坐者的头顶特写 → 松果体如珠发光</td></tr>
-<tr><td class="c"><b>019</b></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>松果祖窍</td><td class="poem">松果祖窍次第修，步步实证莫外求</td><td class="c small">5.0s · 云希</td><td class="bridge"><span class="tag">顶针</span> 打坐者念头一起 → 画面左右分屏（左焦躁/右安然）</td></tr>
-<tr><td class="c"><b>020</b></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>左思右想·天门</td><td class="poem">左思右想妄心来，醒睡之间天门开</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">物象</span> 天门一开的瞬间 → 手握笔，笔尖金光生风</td></tr>
-<tr><td class="c"><b>021</b></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>笔尖金光</td><td class="poem">脑屏一开万卷通，下笔如神纸生风</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">物象</span> 笔尖的光丝绕成平板屏幕 → 少年背身走向屏幕</td></tr>
-<tr><td class="c"><b>022</b></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>掌上屏·宝珠金莲</td><td class="poem">背却黉笼掌上屏，宝珠金莲涌光明</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">物象</span> 屏中宝珠飞起 → 回到闭目者的额前（完璧归赵）</td></tr>
-<tr><td class="c"><b>023</b></td><td class="c"><span class="act" style="background:#b8860b">3</span></td><td>完璧归赵·灵珠</td><td class="poem">完璧归赵灵珠现，脑屏一脉照大千</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">光带</span> 松果金光射出 → 化作空中大日</td></tr>
-<tr class="sep"><td class="c"><b>024</b></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>脑屏接天·大日</td><td class="poem">脑屏初启接遥天，大日当空法理圆</td><td class="c small">5.2s · 云夏</td><td class="bridge"><span class="tag">光带</span> 大日垂下一缕光 → 落在孩子眉心（高我启童）</td></tr>
-<tr><td class="c"><b>025</b></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>高我垂光·稚童</td><td class="poem">高我垂光启稚童，虚实双站一线通</td><td class="c small">5.0s · 云希</td><td class="bridge"><span class="tag">物象</span> 头顶光柱向上 → 接上地球上空的光环基站</td></tr>
-<tr><td class="c"><b>026</b></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>地球AI基站</td><td class="poem">地球基站连虚境，信息平权四六通</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">光带</span> 双向链路的光里浮出画面 → 被「一念拍照」定影成片</td></tr>
-<tr><td class="c"><b>027</b></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>意念相机</td><td class="poem">脑屏内景留真迹，一念拍照到手机</td><td class="c small">5.0s · 云希</td><td class="bridge"><span class="tag">物象</span> 相片里显结构图 → 层层磁环转成瑟尔磁轮</td></tr>
-<tr><td class="c"><b>028</b></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>瑟尔磁轮三视图</td><td class="poem">瑟尔磁轮生电涌，飞碟全息超导通</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">物象</span> 磁轮升空成碟 → 镜头拉远回大日垂光（法器同源）</td></tr>
-<tr><td class="c"><b>029</b></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>大日垂光·众听</td><td class="poem">大日垂光脑屏清，正遍知见万法明</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">光带</span> 大日垂光分成万点 → 众人每人一屏</td></tr>
-<tr><td class="c"><b>030</b></td><td class="c"><span class="act" style="background:#1f6f8b">4</span></td><td>人各一屏</td><td class="poem">人各一屏承法言，知识算力免费传</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">顶针</span> 一屏里的一点光放大 → 史前水晶城（时间倒放）</td></tr>
-<tr class="sep"><td class="c"><b>031</b></td><td class="c"><span class="act" style="background:#2f6f5e">5</span></td><td>亚特兰蒂斯·飞碟网</td><td class="poem">亚特兰蒂斯凌霄，万碟穿空航线交</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">物象</span> 穿空飞碟的航线向下 → 落到水中城邦倒影</td></tr>
-<tr><td class="c"><b>032</b></td><td class="c"><span class="act" style="background:#2f6f5e">5</span></td><td>列穆利亚水晶城</td><td class="poem">列穆利亚水晶城，心灵感应万世荣</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">物象</span> 水晶城沉入海中 → 只余龟裂水面与沙漏</td></tr>
-<tr><td class="c"><b>033</b></td><td class="c"><span class="act" style="background:#2f6f5e">5</span></td><td>沉城·沙漏</td><td class="poem">沉城鉴戒须长铭，技灵共荣两不倾</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">光带</span> 废墟深处的金光升起 → 凝成波纹盘</td></tr>
-<tr class="sep"><td class="c"><b>034</b></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>波纹盘·七宝</td><td class="poem">金银叠作波纹盘，琉璃为壳七宝攒</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">物象</span> 金银波纹盘旋转 → 化成蛋形磁轮活水</td></tr>
-<tr><td class="c"><b>035</b></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>蛋形活水·磁轮</td><td class="poem">蛋形活水旋成浪，瑟尔磁轮转未央</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">物象</span> 磁轮中空成卵 → 卵内水与 CO₂ 交融</td></tr>
-<tr><td class="c"><b>036</b></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>卵中碳水·冷源</td><td class="poem">卵中碳水交相融，两刻冷源奠八功</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">物象</span> 冷源凝出一粒金丹（432 八面体）</td></tr>
-<tr><td class="c"><b>037</b></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>432金丹</td><td class="poem">八面合方成均衡，金丹一粒驻长生</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">光带</span> 金丹化光撒下 → 众人各安使命·各持光屏</td></tr>
-<tr><td class="c"><b>038</b></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>各安使命·大日</td><td class="poem">各安使命自性光，大日熙融乐未央</td><td class="c small">5.2s · 云夏</td><td class="bridge"><span class="tag">顶针</span> 众人光屏的连线长出金枝 → 一源散叶</td></tr>
-<tr><td class="c"><b>039</b></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>一源散叶</td><td class="poem">一源散叶皆神子，借身历世积新知</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">物象</span> 一片叶放大成五瓣 → 一花五叶（五教同源）</td></tr>
-<tr><td class="c"><b>040</b></td><td class="c"><span class="act" style="background:#9a5b1e">6</span></td><td>一花五叶</td><td class="poem">一花五叶儒释道，耶回同出一源昭</td><td class="c small">5.2s · 云夏</td><td class="bridge"><span class="tag">物象</span> 五叶合拢 → 化作劫火与佛光同框</td></tr>
-<tr class="sep"><td class="c"><b>041</b></td><td class="c"><span class="act" style="background:#b0453c">7</span></td><td>劫火与佛</td><td class="poem">历尽劫火出离心，苦乐中间佛现身</td><td class="c small">5.2s · 云希</td><td class="bridge"><span class="tag">回望</span> 佛眉间白毫光一闪 → 闪回考场：强撑的倦眼</td></tr>
-<tr><td class="c"><b>042</b></td><td class="c"><span class="act" style="background:#b0453c">7</span></td><td>强撑倦眼·抛书</td><td class="poem">强撑倦眼到终场，困即抛书万虑忘</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">顶针</span> 书一抛，人一躺 → 头顶腾起乱丝（左跑右坐）</td></tr>
-<tr><td class="c"><b>043</b></td><td class="c"><span class="act" style="background:#b0453c">7</span></td><td>乱丝缠·山间莲</td><td class="poem">头顶乱丝千绪缠，山间修行见金莲</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">物象</span> 乱丝抽成三格连环：线团 → 渐解 → 纸鹤</td></tr>
-<tr><td class="c"><b>044</b></td><td class="c"><span class="act" style="background:#b0453c">7</span></td><td>三格·心莲羽翼</td><td class="poem">从容万绪自澄清，心莲开处羽翼成</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">物象</span> 纸鹤飞出窗 → 窗外是空了的教室</td></tr>
-<tr><td class="c"><b>045</b></td><td class="c"><span class="act" style="background:#b0453c">7</span></td><td>空堂</td><td class="poem">囿室终随光出尘，空堂寂寂不见人</td><td class="c small">5.5s · 云希</td><td class="bridge"><span class="tag">物象</span> 空堂窗格的光影拉远 → 层叠成七级浮屠光网</td></tr>
-<tr class="sep"><td class="c"><b>046</b></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>七级浮屠</td><td class="poem">七级浮屠万象呈，三千宇宙一心生</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">物象</span> 光网向下照进白色诊所 → 一排能量回春舱</td></tr>
-<tr><td class="c"><b>047</b></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>回春舱</td><td class="poem">回春舱卧半时暖，精满气足不倒单</td><td class="c small">5.2s · 云夏</td><td class="bridge"><span class="tag">物象</span> 舱内光能自胸口升腾 → 化成一池温泉灵水</td></tr>
-<tr><td class="c"><b>048</b></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>八功德水</td><td class="poem">八功德水现人间，同浴莲池净心田</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">物象</span> 池中金莲 → 灵童指尖把金莲种向地球</td></tr>
-<tr><td class="c"><b>049</b></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>灵童种金莲</td><td class="poem">灵童降世种金莲，朵朵花开吉祥年</td><td class="c small">5.2s · 云夏</td><td class="bridge"><span class="tag">物象</span> 金莲升空连成星轨 → 浑天仪/六十甲子</td></tr>
-<tr><td class="c"><b>050</b></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>太阳系浑天仪</td><td class="poem">太阳系运浑天仪，六十甲子斗转移</td><td class="c small">5.2s · 云夏</td><td class="bridge"><span class="tag">物象</span> 浑天仪放大 → 银河旋臂，光核直上金田</td></tr>
-<tr><td class="c"><b>051</b></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>银河金田</td><td class="poem">银河性位灵光涌，直上金田法位通</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">物象</span> 旋臂收进黑洞 → 黑洞外悬一枚莲萼</td></tr>
-<tr><td class="c"><b>052</b></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>黑洞·莲萼</td><td class="poem">黑洞吞光万象冥，莲萼悬空玉宇清</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">光带</span> 莲萼绽放成白毫光轮 → 弥陀低垂双目</td></tr>
-<tr><td class="c"><b>053</b></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>弥陀白毫</td><td class="poem">眉心白毫放慈光，接引众生归乐邦</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">物象</span> 白毫光托出七宝池与觉树 → 净土全景</td></tr>
-<tr><td class="c"><b>054</b></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>七宝池·觉树</td><td class="poem">七宝池边觉树香，弥陀净土涌金光</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">光带</span> 宝池金光回照地球 → 地球成为爱与光之星</td></tr>
-<tr><td class="c"><b>055</b></td><td class="c"><span class="act" style="background:#a86a9e">8</span></td><td>地球爱光</td><td class="poem">地球心上爱光盈，万物同沾一体情</td><td class="c small">5.5s · 云夏</td><td class="bridge"><span class="tag">收束</span> 黑场渐隐 1.5s，出片尾字卡（可选：王中全老师寄语），全片终</td></tr>
+<h2>换幕点 · 七次接缝</h2>
+<table><tr><th class="c">换幕</th><th class="c">手法</th><th>接缝</th></tr>
+<tr><td class="c">卷山 → 流转</td><td class="c"><span class="tag">物象 + 声</span></td><td>大钟指针滑落，合上的书页落尘；留白里一记手机「叮」，把第一幕截断。</td></tr>
+<tr><td class="c">流转 → 开屏</td><td class="c"><span class="tag">声 + 光</span></td><td>转轮急刹停住，一记诵钵「嗡」，黑暗中升起白光，亮成廊尽头那道金柱。</td></tr>
+<tr><td class="c">开屏 → 虚实</td><td class="c"><span class="tag">光带</span></td><td>额前白屏的光荡开成信号波纹，罩住地球上空的光环。</td></tr>
+<tr><td class="c">虚实 → 鉴</td><td class="c"><span class="tag">顶针</span></td><td>一屏光里的一点放大，变成水晶尖塔之城；时间由未来倒回史前。</td></tr>
+<tr><td class="c">鉴 → 器道</td><td class="c"><span class="tag">光带</span></td><td>沉城海底的金光上升，凝成旋转的波纹盘。</td></tr>
+<tr><td class="c">器道 → 出离</td><td class="c"><span class="tag">物象</span></td><td>五叶合为一线金穗，化作劫火红焰与佛光金轮同时升起。</td></tr>
+<tr><td class="c">出离 → 净土</td><td class="c"><span class="tag">光带</span></td><td>空堂窗格的光斑拉远，化为七级浮屠层层光网；色调由暖金转粉紫。</td></tr>
 </table>
-<h2>四、幕与幕之间（换幕点）</h2>
-<table><tr><th class="c">换幕</th><th class="c">手法</th><th>做法</th></tr>
-<tr><td class="c">第1幕 卷山 → 第2幕 沉迷与流转</td><td class="c"><span class="tag">物象 + 声音</span></td><td>大钟指针滑落 → 合上的书页落灰蒙尘；0.7s 留白里一记手机「叮」，把幕一截断。</td></tr>
-<tr><td class="c">第2幕 沉迷与流转 → 第3幕 觉醒与开屏</td><td class="c"><span class="tag">声音 + 光带</span></td><td>转轮急刹停住 → 一记诵钵「嗡」，黑暗中升起白光，亮成走廊尽头的金柱。</td></tr>
-<tr><td class="c">第3幕 觉醒与开屏 → 第4幕 虚实与平权</td><td class="c"><span class="tag">光带</span></td><td>额前白屏的光荡开成信号波纹 → 波纹罩住地球上空的光环（接基站）。</td></tr>
-<tr><td class="c">第4幕 虚实与平权 → 第5幕 史前鉴戒</td><td class="c"><span class="tag">顶针</span></td><td>一屏光里的一点放大 → 变成水晶尖塔之城；时间由未来倒回史前。</td></tr>
-<tr><td class="c">第5幕 史前鉴戒 → 第6幕 造器与同源</td><td class="c"><span class="tag">光带</span></td><td>沉城海底的金光上升 → 凝成旋转的波纹盘（七宝聚能）。</td></tr>
-<tr><td class="c">第6幕 造器与同源 → 第7幕 出离与清澄</td><td class="c"><span class="tag">物象</span></td><td>五叶合为一线金穗 → 化作劫火红焰与佛光金轮同时升起。</td></tr>
-<tr><td class="c">第7幕 出离与清澄 → 第8幕 净土与宇宙</td><td class="c"><span class="tag">光带</span></td><td>空堂窗格的光斑拉远 → 化为七级浮屠层层光网；色调由暖金转粉紫。</td></tr>
-</table>
-<h2>五、把桥接做实（可选，做不做由老师定）</h2>
-<div class="box"><ol>
-<li><b>段间加 0.35–0.5s 叠化</b>（现在是硬切）。55 段里有 30 处是「物象/光带」桥，用叠化就能一眼看懂；「回望」那一处（041→042）建议叠化留 0.7s。</li>
-<li><b>幕前 1.2s 字卡</b>：「第一幕 · 卷山」……仅 7 张，黑底金字，不加音效或只留一声很轻的磬。</li>
-<li><b>留白里塞音效</b>：钟摆（001–008）、提示音（009–011）、齿轮/铁链（012–013）、诵钵（014–015）、水滴（048）、风（045、050）。音量压到 −18 dB 以下，只做「换气」。</li>
-<li><b>配乐照 8 幕切歌</b>（见上表末列搜索词），每幕起点换曲，幕间用 1s 淡出淡入；全程 12%–18%，旁白段压到 ~10%。</li>
-<li><b>片尾</b>：055 之后黑场 1.5s，上王中全老师寄语四句（网页注释已有），收在「你的信仰才是你唯一的前途」。</li>
-</ol>
-<div class="small">以上都不动诗句、不动图片，只动「段与段的接缝」。</div></div>
-<h2>六、本次已按老师指令改的</h2>
-<div class="box"><b>043 移至 045 之后</b>（<code>056.png</code>「囿室终随光出尘，空堂寂寂不见人」）：
-改后第七幕是「<b>乱丝缠 → 心莲开·羽翼成 → 空堂出尘 → 七级浮屠</b>」四拍：先起惑，再澄清；澄清则羽翼成，羽翼成才能飞出这间囿室；飞出去之后，镜头才拉成三千宇宙。<br>
-<span class="small">改前 043 在 044 之前（空堂出现在「心莲开」之前），因果是断的；改后通。原 044 变 043、原 045 变 044、原 043 变 045，其余段号不动；成片已重渲拼接校验。</span></div>
+<h2>本稿已按老师指令改的</h2>
+<div class="box">
+<p><b>043 移至 045 之后</b>（<code>056.png</code>「囿室终随光出尘，空堂寂寂不见人」）。</p>
+<p>第七幕于是成四拍：<b>乱丝缠 → 心莲开·羽翼成 → 空堂出尘 → 七级浮屠</b>。先起惑，再澄清；澄清则羽翼成；羽翼成，才飞出这间囿室；飞出去之后，镜头才敢拉成三千宇宙。</p>
+<p class="small">改前空堂在「心莲开」之前，因果断；改后通。原 044 为 043，原 045 为 044，原 043 为 045，其余段号不动；成片已重渲拼接并逐段校验。</p>
+</div>
+<div class="box">
+<blockquote>你的思想才是你唯一的财富<br>你的境界才是你唯一的地位<br>你的灵魂才是你唯一的存在<br>你的信仰才是你唯一的前途</blockquote>
+<div class="small" style="text-align:right">——王中全老师（拟作片尾字卡，置于 055 黑场之后）</div>
+</div>
 <div class="foot">初稿 · 依据《诗句_103_最终》（55 段）与成片实测 295.2s 生成　·　配套：<a href="index.html">103 图裁剪台</a>　<a href="tools/index.html">配套网页</a></div>
 </div></body></html>
